@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_installation_logs">Application Installation Logs</string>
+    <string name="network_logs">Network Logs</string>
+    <string name="config">Config</string>
+    <string name="ip_hostname">IP/Hostname</string>
+    <string name="logs_stored">Logs Stored in the Server</string>
+    <string name="logs_not_stored">Logs not stored in the Server\n(Try Manually to send Logs)</string>
+    <string name="title_activity_settings">Settings</string>
+</resources>
